@@ -1,0 +1,249 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: 'Jost', sans-serif;
+}
+
+.principal {
+    display: flex;
+    height: 100vh; /* A altura do container ocupa toda a viewport vertical */
+        
+  }
+  
+  .side-div {
+    box-sizing: border-box;
+    padding: 20px;
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  #div1 {
+    width: 30%; /* Definir a largura desejada, agora 30% */
+    background-color: rgb(222, 222, 222); /* Cor de fundo da primeira div */
+    margin-bottom: 20px; /* Espaçamento para baixo do título na primeira div */
+    height: 120vh;
+  }
+
+  .titulo-div1{
+
+    margin-bottom: 20%;
+    text-decoration: underline;
+
+  }
+
+  .avaliacao-container{
+
+    margin-bottom: 5px;
+}
+
+.avaliacao-titulo{
+
+    font-size:28px;
+    
+}
+
+
+.rating {
+    margin-top: 20px;
+    margin-left: 0; /* Altere o valor de margin-left para 0 para alinhar à esquerda */
+}
+
+.rating label {
+    display: inline-block;
+    width: 35px;
+    height: 21px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+    margin-bottom: 45px;
+    font-size: 30px;
+
+
+}
+
+.rating input{
+
+    display: none;
+}
+
+.estrelas {
+    margin-top: 10px; /* Espaçamento entre as estrelas e os labels abaixo */
+    margin-bottom: 30px;
+    margin-left: 50px;
+}
+
+.estrelas label {
+    margin-right: 5px; /* Espaçamento entre os dois labels */
+    font-size: 25px;
+    margin-bottom: 20px;
+
+    
+} 
+
+.link-div1{
+
+    text-decoration: none;
+    background-color: #4E4FEB;
+    color: white;
+    border-radius: 5%;
+    width: 250px; 
+    margin-top: 30px;
+    padding: 5px;
+    font-size: large;
+}
+
+.cnpj {
+  font-size: 24px ; /* Aumenta o tamanho da fonte */
+  margin-bottom: 10px ; /* Adiciona espaçamento abaixo do rótulo */
+}
+
+/* Input do CNPJ */
+.cnpj-input {
+  font-size: 18px; /* Aumenta o tamanho da fonte */
+  margin-bottom: 45px;  /* Adiciona espaçamento abaixo do input */
+  height: 30px ;
+  width: 380px;
+
+}
+
+.consultar{
+
+  font: 600;
+  font-size: 30px;
+  width: 240px;
+  height: 250px;
+  height: 39px;
+  margin-bottom: 60px;
+  margin-left: 200px;
+  color: white;
+  background-color: #4E4FEB;
+  border: none;
+  border-radius: 15px;
+  font-family: 'Jost', sans-serif;
+
+}
+
+/* DIV 1 FIM */
+/* DIV 2 COMEÇO */
+#div2 {
+  width: 70%;
+  background-color: white;
+  height: 120vh;
+  display: flex;
+  flex-direction: column; /* Adiciona esta propriedade para empilhar os itens verticalmente */
+
+  padding: 20px; /* Adiciona algum espaçamento interno */
+}
+
+#div2 h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+#div2 table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#div2 th {
+  padding: 10px;
+  height: 5px;
+  width: 5%;
+  border: 1px solid #4E4FEB;
+  background-color: #4E4FEB;
+  color: white;
+  margin-bottom: 10px;
+}
+
+#div2 td {
+  padding: 5px;
+  height: 70px;
+  width: 30px;
+  border: 1px solid #e0e0e0;
+  background-color: #e0e0e0;
+  color: black;
+}
+
+/* Botão Apagar */
+.apagar {
+  font-size: 18px;
+  margin-top: 20px;
+  background-color: #4E4FEB;
+  color: white;
+  margin: 10px;
+  border: 1px solid #4E4FEB;
+  height: 50px;
+  border-radius: 15%;
+  width: 100px;
+}
+
+/* Label de Descrição */
+label[for="descricao"] {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* Textarea para a Descrição */
+.descricao {
+  font-size: 16px;
+  margin-top: 5px;
+  width: 100%;
+  max-width: 100%;
+  min-height: 100px;
+  margin-bottom: 20px; /* Reduzi o espaçamento inferior */
+}
+
+/* Botão Adicionar Serviço */
+.adicionar-servico {
+  font-size: 18px;
+  margin-top: 10px;
+  background-color: #4E4FEB;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 20px;
+  cursor: pointer;
+  width: 256px;
+}
+
+/* Botão Excluir */
+.excluir {
+  font-size: 18px;
+  margin-top: 10px;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 20px;
+  cursor: pointer;
+  width: 256px;
+}
+
+.input-file-container {
+  display: flex;
+  align-items: left;
+  justify-content: left;
+  margin-top: 20px;
+}
+
+.custom-file-upload {
+  font-size: 18px;
+  background-color: #4E4FEB;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+
+.maior-espacamento {
+  margin-top: 15px;
+  font-size: 30px; /* Ajuste o tamanho das estrelas conforme necessário */
+  margin-right: 10px; /* Ajuste o espaço entre as estrelas conforme necessário */
+  margin-bottom: 25px;
+}

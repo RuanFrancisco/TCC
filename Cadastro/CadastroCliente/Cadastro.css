@@ -1,0 +1,75 @@
+body {
+    background: linear-gradient(to bottom, black, rgb(65, 64, 64));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;  
+    font-family: 'Jost', sans-serif;
+  }
+  
+  .form-container {
+    background-color: #3f3fec;
+    color: white;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    width: 400px;
+    height: 600px; /* Aumentando a altura para acomodar o botão abaixo */
+    margin: 20px; /* Adicionando margem para separar os dois formulários */
+    display: flex; /* Adicionando flex para alinhar os formulários em coluna */
+    flex-direction: column; /* Alinhando os elementos verticalmente */
+  }
+  
+  .form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px; /* Aumentando o espaçamento entre os campos */
+  }
+
+
+  .form-group label {
+    font-weight: bold;
+    font-size: 20px;
+    margin-right: 10px;
+    width: 150px;
+    margin-bottom: 0; /* Removendo a margem inferior para melhorar o espaçamento */
+  }
+  
+  .form-group input, .form-group select, .form-group textarea {
+    flex: 1;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    
+  }
+  
+  .form-group textarea {
+    resize: vertical; /* Permite apenas redimensionar verticalmente */
+    min-height: 100px; /* Altura mínima do textarea */
+    max-height: 200px; /* Altura máxima do textarea */
+  }
+  
+  .form-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: white;
+    color: #3f3fec;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 40px; /* Posiciona o botão no final do container */
+  }
+
+  .form-btn:hover {
+    background-color: rgb(228, 228, 228);
+  }
+  
+  .form-title {
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 30px; /* Reduzindo a margem inferior do título */
+  }

@@ -1,0 +1,261 @@
+        *{
+        margin: 0%;
+        padding: 0%;
+        font-family: 'Jost', sans-serif;
+        }
+
+
+
+        /* Header */
+
+        header{
+
+            display: flex;
+            justify-content: space-between;
+            height: 5.25rem;
+            width: auto;
+            text-align: center;
+            align-items: center;
+            color: white;
+            background: #4E4FEB;
+            
+        }
+
+        .Titulo-Header{
+
+            font-size: 40px;
+            padding: 25px;
+        }
+
+        .Links-Header{
+
+        margin-top: 8px;
+        padding: 20px;
+
+        }
+
+        .Paginas-Header{
+
+        margin-right: 35px;
+        text-decoration: none;
+        color: white;
+
+        }
+
+        .Paginas-Header3{
+
+        color: white;
+        margin-right: 70px;
+        text-decoration: none;
+
+        }
+
+        .Paginas-Header:hover{
+
+            color: black;
+        }
+
+        .Paginas-Header3:hover{
+
+        color: black;
+
+        }
+
+        .Icone-Header{
+
+        font-size: 25px;
+        margin-right: 5px;
+        color: white;
+        }
+
+        .Icone-Header:hover{
+
+        color: black;
+
+        }
+
+        /* Header Fim */
+
+
+        /* Apresentacao */
+        .Apresentacao{
+
+            display: flex;
+            justify-content: space-between;
+            max-height: 90vh;
+            color: white;
+            background: linear-gradient(to bottom, black, rgb(65, 64, 64));
+            padding: 45px;
+            
+        }
+
+
+        .Apresentacao img{
+
+            width: 150px;
+            height: 150px;
+            border-radius: 20%;
+            margin-left: 30px;
+
+        }
+
+
+        .Apresentacao-Titulo{
+
+            font-size: 35px;
+            padding: 5px ;  
+            margin-bottom: 20px;
+            
+
+        }
+
+        .Apresentacao-Texto{
+
+            font-weight: 800px;
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        /* Apresentacao FIM */
+
+
+        /* Divisoes dos forms */
+
+        .Divisoes{
+
+        width: auto;
+        display: flex;
+        background-color: rgb(65, 64, 64) ;
+
+
+        }
+
+        .Titulo-Divisao{
+            
+        font-size: 40px;
+        padding: 45px;
+        font-weight: 700px; ;
+
+        }
+
+        .Titulo-Divisao1{
+            
+            font-size: 35px;
+            padding: 45px;
+        
+        }
+
+        .Texto-Divisao{
+
+        font-size: 23px;
+        font-weight: 3000px;
+        padding: 10px;
+        line-height: 1.6em;
+        height: 150px;
+        
+
+        }
+
+        .Texto-Divisao1{
+
+            font-size: 23px;
+            font-weight: 3000px;
+            padding: 10px;
+            line-height: 1.6em;
+            height: 150px;
+        }
+
+
+        .Cliente{
+
+            margin-top: 2%;
+            width: 31.33%;
+            height: 49em;
+            margin-right: 0.3rem;
+            margin-left: 1.5rem;    
+            margin-bottom: 5%;
+            border-radius: 15px;
+            text-align: center ;
+            color: white;
+            background-color: #4E4FEB;
+        }
+
+        .Prestador{
+
+            margin-top: 2%;
+            width: 33.33%;
+            height: 49em;
+            margin-right: 1.5rem;
+            margin-left: 1.5rem;
+            margin-bottom: 5%;
+            border-radius: 15px;
+            text-align: center;
+            color: white;
+            background-color: #4E4FEB;
+
+        }
+
+        .Empresa{
+
+            margin-top: 2%;
+            width: 31.33%;
+            height: 49em;
+            margin-right: 1.5rem;
+            margin-left: 0.3rem;
+            color: white;
+            background-color: #4E4FEB;
+            margin-bottom: 5%;
+            border-radius: 15px;
+            text-align: center ;
+        }
+
+        .links{
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            
+        }
+
+    .Botao-Form1,
+    .Botao-Form {
+        color: #4E4FEB;
+        background-color: white;
+        border: #EEEEEE solid 1px;
+        border-radius: 15px;
+        gap: 30%;
+        margin-top: 15%;
+        height: 80px;
+        width: 50%;
+        text-decoration: none; /* Adicione isso para remover o sublinhado padrão */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+        font-size: 16px;
+        cursor: pointer;
+    }
+        
+
+
+        /* Divisoes dos forms FIM */
+
+        /* Footer */
+
+        footer{
+
+            
+            text-align: center;
+            color: white;
+            height: 4rem;
+            background-color: #4E4FEB;
+            
+        }
+
+        .texto-footer{
+
+        padding: 20px;
+
+        }
+
+        /* Footer Fim */

@@ -1,0 +1,157 @@
+/* ... (seu CSS existente) */
+
+body {
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;  
+  font-family: 'Jost', sans-serif;
+}
+  
+  main {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 100%;
+    height: 100vh;
+  }
+  
+  .primeira {
+    flex: 1; /* Primeira div ocupando 25% */
+    background-color: #e1e3e4; /* Cor de fundo da primeira div */
+    padding: 20px;
+    box-sizing: border-box;
+    /* text-align: center; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .primeira-label-select{
+
+    flex-direction: row;
+
+  }
+  .primeira h2 {
+    font-size: 24px; /* Aumenta o tamanho do título */
+    margin-bottom: 20px; /* Espaçamento inferior */
+    
+}
+
+label[for="servicos"], select {
+    width: 40%; /* Ocupa a largura total do container */
+    max-width: 100%; /* Garante que não ultrapasse a largura do container */
+    height: 30px;
+    margin-bottom: 10px; /* Espaçamento inferior */
+    font-size: 18px;
+    margin-right: 15px;
+}
+
+.seleciona-servico {
+    background-color: #3498db; /* Cor de fundo azul */
+    color: white; /* Cor do texto branco */
+    padding: 10px; /* Espaçamento interno */
+    border: none; /* Remove a borda */
+    cursor: pointer; /* Altera o cursor ao passar sobre o botão */
+    width: 60%;
+    margin-top: 40px;
+    height: 5%;
+    margin-left: 150px;
+    border: none;
+    border-radius: 12px;
+}
+  
+  .segunda {
+    flex: 3; /* Segunda div ocupando 75% */
+    background-color: #f8f8f8; /* Cor de fundo da segunda div */
+    padding: 20px;
+    box-sizing: border-box;
+  }
+  
+  /* Modificações para a tabela */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  table, th, td {
+    border: 1px solid  #f8f8f8;
+  }
+  
+  th {
+    padding: 25px;
+    text-align: left;
+    color: white ;
+    background-color: #3498db;
+  }
+
+  td{
+    padding: 25px;
+    text-align: left;
+    color: rgb(0, 0, 0) ;
+    background-color: #ebeced;
+  
+
+  }
+  
+  tr:nth-child(even) {
+    background-color: #f2f2f2;
+  }
+  
+  .th1{
+
+    padding: 25px;
+    text-align: left;
+    color: black ;
+    background-color: #f2f2f2;
+
+
+  }
+
+
+
+  .terceira {
+    flex: 1; /* Terceira div ocupando 25% */
+     background-color: #f8f8f8; /* Cor de fundo da segunda div */
+    padding: 10px;
+    box-sizing: border-box;
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+}
+
+.imagem-container {
+    display: flex;
+    gap: 80px; /* Espaçamento entre as imagens */
+}
+
+.imagem {
+    max-width: 100%; /* Garante que a imagem não ultrapasse a largura do container */
+    height: 200px; /* Mantém a proporção da imagem */
+    width: 200px;
+}
+
+  
+.imagem-1{
+
+  margin-left: 200px;
+  max-width: 100%; /* Garante que a imagem não ultrapasse a largura do container */
+    height: 200px; /* Mantém a proporção da imagem */
+    width: 200px;
+}
+
+/* Ajustes para o label e textarea */
+label[for="descricao"] {
+  font-size: 22px; /* Tamanho do texto do label */
+  margin-bottom: 40px; /* Espaçamento inferior */
+}
+
+textarea[name="descricao"] {
+  width: 100%; /* Ocupa a largura total do container */
+  max-width: 100%; /* Garante que o textarea não ultrapasse a largura do container */
+  height: 150px; /* Altura do textarea */
+  padding: 10px; /* Espaçamento interno */
+  box-sizing: border-box;
+}

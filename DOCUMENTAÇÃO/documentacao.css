@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: 'Jost', sans-serif;
+}
+
+.container {
+    display: flex;
+    height: 100vh; /* A altura do container ocupa toda a viewport vertical */
+}
+
+.div1 {
+    width: 30%;
+    background-color: #e7e3e3; /* Cor de fundo da div 1 */
+    height: 115vh; /* Altura da tela inteira */
+    box-sizing: border-box; /* Inclui margens e preenchimentos na largura */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Alinhamento vertical */
+    align-items: center; /* Alinhamento horizontal */
+}
+
+.div2 {
+    width: 70%; /* Ajustamos a largura para acomodar a margem da div1 */
+    background-color: #c0c0c0; /* Cor de fundo da div 2 */
+    height: 110vh; /* Altura da tela inteira */
+    padding: 20px;
+    display: flex; /* Use um layout flexível para organizar os elementos */
+    flex-direction: column; /* Organize os elementos em uma coluna vertical */
+
+    /* Espaçamento entre os elementos da div2 */
+    gap: 5px;
+}
+
+input[type="submit"] {
+    background-color: #3498db;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+input[type="button"] {
+    background-color: #3498db;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+
+.label{
+
+    font-size: 18px;
+    color: white;
+
+}
+
+.cnpj-input, .consultar-btn {
+    margin-bottom:  60px; /* Espaçamento entre o input CNPJ e o botão Consultar */
+}
+
+.input-container {
+    display: flex;
+    align-items: center; /* Centraliza verticalmente os elementos no container */
+}
+.cnpj-label {
+    font-size: 20px; /* Aumenta o tamanho da fonte do rótulo */
+    margin-right: 30px; /* Espaçamento à direita do rótulo para separá-lo do campo de entrada */
+    margin-bottom: 70px;
+}
+
+.cnpj-input{
+
+    padding: 10px 20px;
+
+}
+
+.labeldv2{
+
+font-size: 18px;
+margin-bottom: 4px;
+
+}

@@ -1,0 +1,216 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: 'Jost', sans-serif;
+    }
+
+
+/* Header */
+
+header{
+
+    display: flex;
+    justify-content: space-between;
+    height: 5.25rem;
+    width: auto;
+    text-align: center;
+    align-items: center;
+    color: white;
+    background: #4E4FEB;
+    
+}
+
+.Titulo-Header{
+
+    font-size: 40px;
+    padding: 25px;
+}
+
+.Links-Header{
+
+margin-top: 8px;
+padding: 20px;
+
+}
+
+.Paginas-Header{
+
+margin-right: 35px;
+text-decoration: none;
+color: white;
+
+}
+
+.Paginas-Header3{
+
+color: white;
+margin-right: 70px;
+text-decoration: none;
+
+}
+
+.Paginas-Header:hover{
+
+    color: black;
+}
+
+.Paginas-Header3:hover{
+
+   color: black;
+
+}
+
+.Icone-Header{
+
+font-size: 25px;
+margin-right: 5px;
+color: white;
+}
+
+.Icone-Header:hover{
+
+color: black;
+
+}
+
+/* Header Fim */
+
+
+
+/* main */
+
+
+main{
+
+
+    padding: 2%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between ;
+    color: white;
+    background: linear-gradient(to bottom, black, rgb(65, 64, 64));
+    
+    }
+    
+    main .conteúdo-principal{
+    display: flex;
+    flex-direction: column;
+    margin-right: 50px;
+    width: auto;
+    
+    }
+    
+    main .conteúdo-principal h2{
+    
+    margin-bottom: 10%;
+    margin-top: 10%;
+    font-size: 2.3em;
+    
+    }
+    
+    main .conteúdo-principal .texto{
+    
+    width: 100%;
+    font-size: 1.3em;
+    font-weight: 500;
+    line-height: 1.6em;
+    text-align: justify;
+    text-indent: 2em;
+    
+    }
+    
+    main .conteúdo-principal .inspiracao{
+    
+        width: 100%;
+        font-size: 1.3em;
+        font-weight: 500;
+        line-height: 1.6em;
+        text-align: justify;
+        text-indent: 2em;
+        
+        }
+
+    
+    
+    main .inspiracao .insp_container{
+    
+    display: flex;
+    align-items: center;
+    margin-bottom: 10%;
+    
+    }
+    
+    main .inspiracao .insp_container .insp{
+    
+    width: 175px;
+    height: 175px;
+    padding: 10px;
+    background-color: #4E4FEB;
+    border-radius: 8%;
+    margin-right: 2.8em;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10%;
+    }
+    
+    main .inspiracao .insp_container .insp img{
+    
+    width: 80%;
+    margin-bottom: 10%;
+    
+    }
+    
+    
+
+    
+    main figure{
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10%;
+    margin-left: 5%;
+    margin-right: 30%;
+    
+    }
+    
+    main figure img{
+    
+    width: 530px;
+    height: 400px;
+    border-radius: 10px ;
+    margin-left: 25%;
+    margin-right: 25%;
+    margin-bottom: 10%;
+    
+    
+    }
+    
+    main figcaption {
+    
+        margin-left: 25%;
+        margin-right: 25%;
+    }
+
+
+    /* fim do main */
+
+
+    footer{
+
+    
+        text-align: center;
+        color: white;
+        height: 4rem;
+        background-color: #4E4FEB;
+        
+    }
+    
+    .texto-footer{
+    
+    padding: 20px;
+    
+    }
