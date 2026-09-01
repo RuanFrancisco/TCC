@@ -14,12 +14,14 @@ O sistema foi desenvolvido com o objetivo de aplicar conhecimentos de desenvolvi
 
 * Cadastro de usuários
 * Cadastro de prestadores de serviços
+* Cadastro de Empresas
 * Cadastro de serviços
 * Consulta de serviços
 * Solicitação de contratação
 * Gerenciamento de contratações
 * Armazenamento de dados em banco de dados
 * Interface web para interação com o sistema
+  
 
 ## Tecnologias utilizadas
 
